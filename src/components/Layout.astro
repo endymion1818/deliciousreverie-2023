@@ -1,6 +1,5 @@
 ---
-import Search from "astro-pagefind/components/Search";
-import { ViewTransitions } from 'astro:transitions'
+import Search from "astro-pagefind/components/Search.astro";
 import { SEO } from 'astro-seo'
 import Header from './Header.astro'
 import Footer from './Footer.astro'
@@ -10,7 +9,7 @@ import {
   subtitle,
   menuItems,
   footerMenuItems,
-  socialLinks, 
+  socialLinks,
 siteUrl} from '../../sitedata';
 
 const { pageTitle, pageDescription, canonical, classes } = Astro.props
@@ -55,7 +54,6 @@ import "./global.css";
     {...seoProps}
     canonical={canonical ?? `${siteUrl}${pathname}`}
    />
-   <ViewTransitions />
 </head>
 <body class="leading-relaxed text-black bg-secondary">
     <Header title={title} menuItems={menuItems} subtitle={subtitle} />
