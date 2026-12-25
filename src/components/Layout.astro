@@ -1,5 +1,5 @@
 ---
-import Search from "astro-pagefind/components/Search.astro";
+import PagefindConfig from "astro-pagefind/components/PagefindConfig.astro";
 import { SEO } from 'astro-seo'
 import Header from './Header.astro'
 import Footer from './Footer.astro'
@@ -10,7 +10,8 @@ import {
   menuItems,
   footerMenuItems,
   socialLinks,
-siteUrl} from '../../sitedata';
+  siteUrl
+} from '../../sitedata';
 
 const { pageTitle, pageDescription, canonical, classes } = Astro.props
 
@@ -59,7 +60,8 @@ import "./global.css";
     <Header title={title} menuItems={menuItems} subtitle={subtitle} />
     <div class="py-4 bg-accent">
       <div class="py-4 mx-auto max-w-contain">
-        <Search id="search" className="pagefind-ui" uiOptions={{ showImages: false }}  />
+          <PagefindConfig />
+          <pagefind-searchbox></pagefind-searchbox>
       </div>
     </div>
     <main class=`pt-6 pb-10 mx-auto max-w-contain` id="main">

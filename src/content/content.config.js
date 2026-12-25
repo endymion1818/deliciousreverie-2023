@@ -1,16 +1,22 @@
-// Import utilities from `astro:content`
-import { z, defineCollection } from "astro:content";
-// Define a `type` and `schema` for each collection
-const postsCollection = defineCollection({
-    type: 'content',
-    schema: z.object({
-      title: z.string(),
-      datePublished: z.date(),
-      description: z.string(),
-      tags: z.array(z.string())
-    })
+// 1. Import utilities from `astro:content`
+import { defineCollection } from "astro:content";
+
+// 2. Import loader(s)
+import { glob } from "astro/loaders";
+
+// 3. Import Zod
+import { z } from "astro/zod";
+
+// 4. Define a `loader` and `schema` for each collection
+const posts = defineCollection({
+  loader: glob({ base: "./src/content/posts", pattern: "**/*.md" }),
+  schema: z.object({
+    title: z.string(),
+    datePublished: z.coerce.date(),
+    description: z.string(),
+    tags: z.array(z.string()),
+  }),
 });
-// Export a single `collections` object to register your collection(s)
-export const collections = {
-  posts: postsCollection,
-};
+
+// 5. Export a single `collections` object to register your collection(s)
+export const collections = { posts };
