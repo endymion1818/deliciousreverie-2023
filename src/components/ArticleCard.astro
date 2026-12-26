@@ -4,7 +4,7 @@ import FormatDate from "./FormatDate.astro"
 const { post, showTags = true } = Astro.props
 const { data } = post
 ---
-<a href={`/posts/${post.slug}/`} class="hover:tw-bg-zinc-400">
+<a href={`/posts/${post.id}/`} class="hover:tw-bg-zinc-400">
   {post.shareCard && (
     <img src={post.shareCard} />
   )}
