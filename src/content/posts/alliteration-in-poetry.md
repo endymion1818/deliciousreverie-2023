@@ -1,7 +1,6 @@
 ---
 title: "Alliteration in Poetry"
-description: "I've slowly begun to realise something about my taste in poetry, and I wonder how much this is because of my Welsh heritage. As a result, I'm diving more into traditional Welsh poetry, and really enjoying what I find.
-"
+description: "I've slowly begun to realise something about my taste in poetry, and I wonder how much this is because of my Welsh heritage. As a result, I'm diving more into traditional Welsh poetry, and really enjoying what I find."
 tags: 
   - literature
 datePublished: 2024-03-15

@@ -1,7 +1,6 @@
 ---
 title: "Building a Frontend With GatsbyJS"
-description: "This article was originally published for Webiny's technical documentation portal and takes readers through how to build a frontend for Webiny Headless CMS with Gatsby.
-"
+description: "This article was originally published for Webiny's technical documentation portal and takes readers through how to build a frontend for Webiny Headless CMS with Gatsby."
 tags: 
   - javascript
   - react

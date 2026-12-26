@@ -1,7 +1,6 @@
 ---
 title: "Automated accessibility testing is great, but ..."
-description: "We recently had a situation using jest-axe in tests, where the landmarks feature wasn't work as expected. This helped me verify why we shouldn't rely solely on automated tools, never mind how good they are.
-"
+description: "We recently had a situation using jest-axe in tests, where the landmarks feature wasn't work as expected. This helped me verify why we shouldn't rely solely on automated tools, never mind how good they are."
 tags: 
   - javascript
   - react

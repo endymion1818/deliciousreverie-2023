@@ -1,7 +1,6 @@
 ---
 title: "First Steps with Story Animations"
-description: "For a while now I've really enjoyed tinkering with animations as a way to bring a lot more quality to my projects. But as well as providing interactivity, I was curious to explore another way animations can be used in a project: to tell a story.
-"
+description: "For a while now I've really enjoyed tinkering with animations as a way to bring a lot more quality to my projects. But as well as providing interactivity, I was curious to explore another way animations can be used in a project: to tell a story."
 tags: 
   - animation
   - css

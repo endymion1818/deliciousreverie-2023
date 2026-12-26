@@ -1,7 +1,6 @@
 ---
 title: "Using WSL (BASH for Windows)"
-description: "At a new job I've been tasked with moving to Windows as my main production environment. At first approaching this idea with some trepidation, I have since discovered and been able to install the new Windows Subsystem for Linux on my PC, and it's proven to be a really useful tool.
-"
+description: "At a new job I've been tasked with moving to Windows as my main production environment. At first approaching this idea with some trepidation, I have since discovered and been able to install the new Windows Subsystem for Linux on my PC, and it's proven to be a really useful tool."
 tags: 
   - linux
 datePublished: 2016-11-01

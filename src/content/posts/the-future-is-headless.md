@@ -1,7 +1,6 @@
 ---
 title: "The Future is Headless"
-description: "If you've been in the industry for any length of time, the chances are that you've been in one of those discussions about CMSes that are never resolved. That is about to change forever ...
-"
+description: "If you've been in the industry for any length of time, the chances are that you've been in one of those discussions about CMSes that are never resolved. That is about to change forever ..."
 tags: 
   - cms
   - engineering

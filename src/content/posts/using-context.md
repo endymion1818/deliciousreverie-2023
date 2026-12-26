@@ -1,7 +1,6 @@
 ---
 title: "Better Performance with the React Context API"
-description: "Build for complexity and performance in this deep dive into React's Context API. This article was originally published in Net Magazine.
-"
+description: "Build for complexity and performance in this deep dive into React's Context API. This article was originally published in Net Magazine."
 tags: 
   - javascript
   - react

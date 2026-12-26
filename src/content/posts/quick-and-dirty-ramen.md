@@ -1,7 +1,6 @@
 ---
 title: "A recipe for quick and dirty ramen"
-description: "I've been slowly perfecting a recipe for ramen that I can quickly make at home for a quick meal. If you too like that sort of thing ... here's my hopefully simple recipe!
-"
+description: "I've been slowly perfecting a recipe for ramen that I can quickly make at home for a quick meal. If you too like that sort of thing ... here's my hopefully simple recipe!"
 tags: 
   - food
 datePublished: 2020-01-28

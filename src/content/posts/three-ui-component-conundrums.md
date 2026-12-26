@@ -1,7 +1,6 @@
 ---
 title: "Three UI Component Conundrums"
-description: "I really like using React with Styled Components for building effective user interfaces. However I have recently come across three conundrums to solve.
-"
+description: "I really like using React with Styled Components for building effective user interfaces. However I have recently come across three conundrums to solve."
 tags: 
   - css
   - javascript

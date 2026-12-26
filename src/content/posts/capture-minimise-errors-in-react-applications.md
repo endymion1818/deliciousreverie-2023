@@ -1,7 +1,6 @@
 ---
 title: "Capture and Minimise Errors in your React Applications"
-description: "If we we've spent any time developing, specifically with JavaScript, we've seen the White Screen of Death. Nothing renders to the screen, and the only way of investigating the issue we caused is by opening the console and looking at the stack trace.
-"
+description: "If we we've spent any time developing, specifically with JavaScript, we've seen the White Screen of Death. Nothing renders to the screen, and the only way of investigating the issue we caused is by opening the console and looking at the stack trace."
 tags: 
   - javascript
   - react

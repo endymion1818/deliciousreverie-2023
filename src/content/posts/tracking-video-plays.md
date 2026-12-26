@@ -1,6 +1,5 @@
 ---
 title: Tracking video plays
-
 description: "The scope of this project was to track how much of a video has been watched periodically, send the data to an API at regular intervals. Here's how I achieved that in a developer-friendly way."
 tags: 
   - javascript
