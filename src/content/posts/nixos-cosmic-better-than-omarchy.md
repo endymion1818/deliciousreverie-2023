@@ -1,6 +1,6 @@
 ---
-title: "NixOS and COSMIC desktop: better than Omarchy"
-description: ""
+title: "NixOS and COSMIC as a daily driver"
+description: "I've just switched to using a different Linux distro and with a new desktop environment, and I'm really happy with the results. Here's a bit more about NixOS and the COSMIC desktop"
 tags: 
   - linux
 datePublished: 2026-12-27
