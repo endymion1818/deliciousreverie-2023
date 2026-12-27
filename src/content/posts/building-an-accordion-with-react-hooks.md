@@ -1,7 +1,6 @@
 ---
 title: "Building an Accordion Component with React Hooks"
-description: "Originally published in print for Net Magazine issue 320. I wanted to showcase how I have begun using React Hooks, and hilight some best practices to follow for better accessibility.
-"
+description: "Originally published in print for Net Magazine issue 320. I wanted to showcase how I have begun using React Hooks, and hilight some best practices to follow for better accessibility."
 tags: 
   - javascript
   - react

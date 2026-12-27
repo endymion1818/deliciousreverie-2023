@@ -1,7 +1,6 @@
 ---
 title: "Testing with Apollo Client mock provider"
-description: "Apollo's MockProvider is a great tool for testing mutations, however it's a little bit magical, making errors a little difficult to find. If your testing your error state, this might come in handy.
-"
+description: "Apollo's MockProvider is a great tool for testing mutations, however it's a little bit magical, making errors a little difficult to find. If your testing your error state, this might come in handy."
 tags: 
   - javascript
   - graphql

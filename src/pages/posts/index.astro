@@ -1,7 +1,6 @@
 ---
 import Layout from '../../components/Layout.astro'
 import Otters from '../../components/Otters.astro'
-import ArticleCard from '../../components/ArticleCard.astro'
 import { getCollection } from 'astro:content';
 import FormatDate from '../../components/FormatDate.astro';
 
@@ -18,7 +17,7 @@ const postsInDateOfPublished = allPosts?.sort((a, b) => {
       <ul class="card bg-secondary">
         <div class="grid grid-cols-1 gap-4">
           {postsInDateOfPublished.map(post => (
-            <a href={`/posts/${post.slug}/`} class="hover:tw-bg-zinc-400">
+            <a href={`/posts/${post.id}/`} class="hover:tw-bg-zinc-400">
             <div class="py-5">
               <h2 class="mb-2 text-2xl tracking-wide card-title text-inherit">
                 <FormatDate datetime={post.data.datePublished}/>

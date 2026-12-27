@@ -38,7 +38,7 @@ const alphabeticalTags = tags.sort((a, b) => {
                 <ul class="text-lg list-disc">
                   {tag.posts.map(post => (
                     <li class="ml-4">
-                      <a class="hover:underline" href={`/posts/${post.slug}/`}>
+                      <a class="hover:underline" href={`/posts/${post.id}/`}>
                         {post.data.title}
                       </a>
                     </li>

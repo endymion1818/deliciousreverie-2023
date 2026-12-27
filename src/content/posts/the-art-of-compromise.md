@@ -1,7 +1,6 @@
 ---
 title: "The Art of Compromise"
-description: "Working as part of a larger team often involves skills that aren't readily taught as part of a person's development career. But they are essential if you're going to be developing software as part of a team.
-"
+description: "Working as part of a larger team often involves skills that aren't readily taught as part of a person's development career. But they are essential if you're going to be developing software as part of a team."
 tags: 
   - leadership
 datePublished: 2019-08-08

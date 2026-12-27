@@ -1,7 +1,6 @@
 ---
 title: "How to scope Typecheck to your project folder"
-description: "Typecheck should only run against the code you write for your project, but I found it's not that obvious to configure that...
-"
+description: "Typecheck should only run against the code you write for your project, but I found it's not that obvious to configure that..."
 tags: 
   - javascript
   - typescript

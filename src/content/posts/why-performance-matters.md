@@ -1,7 +1,6 @@
 ---
 title: "Why Performance Matters"
-description: "Performance seems to be increasingly becoming a battleground for those of us who create websites. How has this situation arisen? How do we cope with these new requirements? How do we ensure our sites and web apps (sorry, Jeremy) don't suffer because of changing landscapes of user — and search engine — requirements.
-"
+description: "Performance seems to be increasingly becoming a battleground for those of us who create websites. How has this situation arisen? How do we cope with these new requirements? How do we ensure our sites and web apps (sorry, Jeremy) don't suffer because of changing landscapes of user — and search engine — requirements."
 tags: 
   - leadership
 datePublished: 2015-10-06

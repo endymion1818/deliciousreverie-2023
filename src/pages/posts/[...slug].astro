@@ -1,12 +1,12 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import BlogLayout from '../../layouts/BlogLayout.astro';
 import getComments from '../../components/getComments';
 
 export async function getStaticPaths() {
   const blogEntries = await getCollection('posts');
   return blogEntries.map(entry => ({
-    params: { slug: entry.slug }, props: { entry },
+    params: { slug: entry.id }, props: { entry },
   }));
 }
 let comments = await getComments();
@@ -21,7 +21,7 @@ const filteredComments = comments?.filter(comment => comment.slug === slug);
 
 
 const { entry } = Astro.props;
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 ---
 <BlogLayout frontmatter={entry.data} comments={filteredComments} slug={slug}>
   <Content />

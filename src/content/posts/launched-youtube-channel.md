@@ -1,7 +1,6 @@
 ---
 title: "I launched a YouTube channel"
-description: "I opened a YouTube channel! It was originally made to teach some kids coding schools, but I think it might prove to be a useful resource I'll be using more often.
-"
+description: "I opened a YouTube channel! It was originally made to teach some kids coding schools, but I think it might prove to be a useful resource I'll be using more often."
 tags: 
   - personal
 datePublished: 2022-05-30
