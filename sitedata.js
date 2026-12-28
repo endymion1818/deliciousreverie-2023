@@ -29,17 +29,14 @@ export let footerMenuItems = [{
     title: 'JavaScript',
     link: '/tags/javascript/'
   }, {
-    title: 'Leadership',
-    link: '/tags/leadership/'
-  }, {
     title: 'Engineering',
     link: '/tags/engineering/'
   },{
     title: 'Personal',
     link: '/tags/personal/'
   }, {
-    title: 'Guestbook',
-    link: '/guestbook/'
+    title: 'AI Use',
+    link: '/ai-policy',
   }, {
     title: 'Agency',
     link: 'https://rhedyn.cymru',
